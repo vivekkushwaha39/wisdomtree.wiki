@@ -5,4 +5,4 @@
 ```csharp
 System.Diagnostics.Process.Start("cmd");
 ```
-**Replace cmd word with your dos command.**
+**Replace cmd  with your dos command.**
