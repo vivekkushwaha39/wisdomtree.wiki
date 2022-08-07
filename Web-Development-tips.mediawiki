@@ -28,7 +28,7 @@ add_action('admin_menu', 'vk_remove_admin_menu');
 
 ```
 <li>How to remove menu commands in word press admin bar</li>
-</ol>
+
 
 ```php
 /**
@@ -48,7 +48,7 @@ add_action('admin_bar_menu', 'vk_remove_admin_bar', 999);
 
 ```
 
-# Add custom post type in word press
+<li>Add custom post type in word press</li>
 
 ```php
 function vk_feedback_post() {
@@ -85,7 +85,7 @@ add_action('init', 'vk_feedback_post');
 
 ```
 
-# Manage display of added post in admin panel [i.e. add or remove columns]
+<li> Manage display of added post in admin panel (i.e. add or remove columns) </li>
 
 A. Add Columns
 
@@ -135,7 +135,7 @@ add_action('manage_contact_request_posts_custom_column', 'vk_manage_contact_colu
 
 ```
 
-# Add text to footer
+<li> Add text to footer </li>
 
 ```php
 function vk_footer_left() {
@@ -165,7 +165,7 @@ add_action('after_setup_theme', 'remove_core_updates');
 
 ```
 
-8. Session management [starting session in php]
+<li>. Session management (starting session in php) </li>
 
 ```php
 /**
@@ -179,3 +179,4 @@ function reg_session(){
 }
 add_action('init',  'reg_session');
 ```
+</ol>
