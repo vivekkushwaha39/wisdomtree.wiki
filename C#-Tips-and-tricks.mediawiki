@@ -1,8 +1,9 @@
-# C\# Tips
+= C# Tips =
 
-## 1. How to Run dos commands in C\#
+== 1. How to Run dos commands in C# ==
 
 ```csharp
 System.Diagnostics.Process.Start("cmd");
 ```
-**Replace cmd  with your dos command.**
+* Replace cmd  with your dos command.
+
