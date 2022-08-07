@@ -41,4 +41,4 @@ The .gcda count data file is generated when a program containing object files bu
 
 The full details of the file format is specified in gcov-io.h, and functions provided in that header file should be used to access the coverage files.
 
-[More documentaion on gcov](https://gcc.gnu.org/onlinedocs/gcc-4.8.1/gcc/Gcov-Data-Files.html)
+[https://gcc.gnu.org/onlinedocs/gcc-4.8.1/gcc/Gcov-Data-Files.html More documentation on gcov]
