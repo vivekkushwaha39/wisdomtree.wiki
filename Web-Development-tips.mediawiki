@@ -1,8 +1,8 @@
-# Web Development tips and tricks
+= Web Development tips and tricks =
 
-## Wordpress
-
-1. How to remove unnecessary menu items from word press admin panel
+== Wordpress ==
+<ol>
+<li>How to remove unnecessary menu items from word press admin panel</li>
 
 ```php
 /**
@@ -27,8 +27,8 @@ function vk_remove_admin_menu() {
 add_action('admin_menu', 'vk_remove_admin_menu');
 
 ```
-
-2. How to remove menu commands in word press admin bar
+<li>How to remove menu commands in word press admin bar</li>
+</ol>
 
 ```php
 /**
@@ -48,7 +48,7 @@ add_action('admin_bar_menu', 'vk_remove_admin_bar', 999);
 
 ```
 
-3. Add custom post type in word press
+# Add custom post type in word press
 
 ```php
 function vk_feedback_post() {
@@ -85,7 +85,7 @@ add_action('init', 'vk_feedback_post');
 
 ```
 
-4. Manage display of added post in admin panel [i.e. add or remove columns]
+# Manage display of added post in admin panel [i.e. add or remove columns]
 
 A. Add Columns
 
@@ -135,7 +135,7 @@ add_action('manage_contact_request_posts_custom_column', 'vk_manage_contact_colu
 
 ```
 
-5. Add text to footer
+# Add text to footer
 
 ```php
 function vk_footer_left() {
