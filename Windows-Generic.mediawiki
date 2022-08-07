@@ -19,7 +19,7 @@ con = DriverManager.getConnection("jdbc:odbc:Driver={Microsoft Access Driver (\*
 
 Replace highlighted path with your Microsoft access database as shown below
 
-![eclipse-replacement](./images/win-generic/package-explorer-resources.png)
+[[./images/win-generic/package-explorer-resources.png]]
 
 
 NOTE: Remember to use double back slash to represent a single slash in java language
@@ -60,7 +60,7 @@ e.printStackTrace();
 
 Replace ```"your path\\footer.txt"``` in above program with your output path
 
-**Possible errors and solutions**
+* Possible errors and solutions
 
 1. The File may Not be written in windows OS because of UAC (User Account Control) Settings
 
@@ -68,5 +68,5 @@ Sol: _Disable UAC or use different path or drive for output file_
 
 NOTE:
 
-1. Do not use relative paths to locate resources in a jar file.
-2. Use forward slashes to represent a path in jar file but use your Operating Systems. Conventions to represent destinations (for e.g. Windows uses backward slash to represent paths).
+#Do not use relative paths to locate resources in a jar file.
+#Use forward slashes to represent a path in jar file but use your Operating Systems. Conventions to represent destinations (for e.g. Windows uses backward slash to represent paths).
