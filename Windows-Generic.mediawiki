@@ -19,7 +19,7 @@ con = DriverManager.getConnection("jdbc:odbc:Driver={Microsoft Access Driver (\*
 
 Replace highlighted path with your Microsoft access database as shown below
 
-[[./images/win-generic/package-explorer-resources.png]]
+[[images/win-generic/package-explorer-resources.png]]
 
 
 NOTE: Remember to use double back slash to represent a single slash in java language
@@ -36,7 +36,7 @@ NOTE: Remember to use double back slash to represent a single slash in java lang
 
 * A popup will open and asks you whether to copy files or link them, choose copy files and press ok
 
-[[./images/win-generic/package-explorer-resources.png ]]
+[[images/win-generic/package-explorer-resources.png]]
 
 === How to Copy resources to and external folder on your drive from jar/executable ===
 
